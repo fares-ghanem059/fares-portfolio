@@ -1,6 +1,19 @@
 // تبديل اللغة بين العربية والإنجليزية
 document.addEventListener("DOMContentLoaded", function () {
     const EN = {
+"دورة عبر الإنترنت في الأمن السيبراني والاختراق الأخلاقي، من مؤسسة The Yong Foundation.": "An online course in Cybersecurity and Ethical Hacking from The Yong Foundation.",
+
+"حفظ الملف PDF": "Save as PDF",
+
+"شاهد مشاريعي": "See my projects",
+"ثغرة حقيقية من مشروعي، وإصلاحها": "A real flaw from my project, and its fix",
+"بدّل بين النسختين لترى كيف يمنع سطر واحد حقن SQL عند تسجيل الدخول.": "Switch between the two versions to see how a small change stops SQL injection at login.",
+"اختيار النسخة": "Choose version",
+"غير آمنة": "Vulnerable",
+"محمية": "Secure",
+"ما يكتبه المستخدم يصبح جزءاً من أمر SQL، فيمكن تجاوز كلمة المرور.": "What the user types becomes part of the SQL command, so the password check can be bypassed.",
+"تُرسل القيمة منفصلة عن الأمر، فتُعامل دائماً كبيانات فقط.": "The value is sent separately from the command, so it is always treated as data.",
+
 "كاشف الروابط المشبوهة": "Suspicious Link Checker", "أداة تفحص شكل الرابط وتنبه لعلامات التصيّد دون أن تفتحه، بالعربية والإنجليزية.": "A tool that inspects how a link is written and warns of phishing signs without opening it, in Arabic and English.",
 "أهدافي": "My goals", "إلى أين أتجه": "Where I am heading", "لا أدرس لأحصل على شهادة فقط، بل لأحمي. في غزة، تضررت المؤسسات التعليمية وانقطعت الكهرباء والإنترنت، وتعلمت أن إعادة البناء يجب أن تكون آمنة من أساسها. وحين بنيت مشروع Vulnerable vs. Secure رأيت كيف يمكن لثغرة صغيرة أن تكشف بيانات الناس، وكيف يمكن لكتابة كود سليم أن تمنعها.": "I do not study only to earn a certificate, but to protect. In Gaza, educational institutions have been damaged and electricity and internet cut off, and I learned that rebuilding must be secure from the ground up. When I built Vulnerable vs. Secure, I saw how a small flaw can expose people's data, and how careful code can prevent it.", "خلال دراستي": "During my studies", "أتقن الشبكات وLinux وتطوير البرمجيات الآمنة، وأبني مشاريع أكثر تقدماً.": "Master networking, Linux and secure software development, and build more advanced projects.", "بعد التخرج": "After graduation", "أعمل في مجال الأمن السيبراني، وأكمل دراسة الماجستير فيه.": "Work in cybersecurity and study for a master's degree in the field.", "لمجتمعي": "For my community", "أساهم في حماية أنظمة المدارس والخدمات الصحية والبلديات، وأنقل ما أتعلمه إلى شباب آخرين.": "Help protect the systems of schools, health services and municipalities, and pass on what I learn to other young people.",
  "تجاوز إلى المحتوى الرئيسي": "Skip to main content",
