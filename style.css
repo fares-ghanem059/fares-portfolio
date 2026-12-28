@@ -128,3 +128,5 @@ body,.hero,.section,#projects,#certificates,#education,#languages{--text:#111;--
 }
 @media print{#projects .btn{display:inline-block!important;background:none!important;border:0;padding:0;color:#1d3f86!important;font-size:12px}#projects .btn::after{content:" — " attr(href);direction:ltr;unicode-bidi:isolate}}
 @media print{html{color-scheme:light;background:#fff}}
+
+.code-note{text-align:center;margin:0 auto 28px;max-width:720px}.code-note a{font-weight:600;text-decoration:underline;display:inline-block}

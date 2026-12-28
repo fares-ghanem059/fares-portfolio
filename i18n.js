@@ -146,10 +146,10 @@ document.addEventListener("DOMContentLoaded", function () {
  "العودة إلى أعلى الصفحة": "Back to top",
  "العودة للأعلى": "Back to top",
 
- "طالب هندسة | هندسة الأمن السيبراني": "Engineering student | Cybersecurity Engineering",
- "أدرس في السنة الأولى من بكالوريوس الهندسة بجامعة الأزهر – غزة، وتخصصي هندسة الأمن السيبراني. أعمل على بناء أساس تقني متين في البرمجة وأمن التطبيقات والشبكات، وأسعى إلى تحويل ما أتعلمه إلى مشاريع عملية تساعد على حماية الأنظمة والبيانات.": "I am in the first year of a bachelor's programme in Engineering at Al-Azhar University in Gaza, specialising in Cybersecurity Engineering. I am building a strong technical foundation in programming, application security and networks, and aim to turn what I learn into practical projects that help protect systems and data.",
- "أنا طالب في السنة الأولى من مرحلة البكالوريوس بكلية الهندسة في جامعة الأزهر – غزة، وتخصصي هندسة الأمن السيبراني. يتركز اهتمامي على فهم كيفية عمل الأنظمة الرقمية، واكتشاف نقاط الضعف فيها، وتطبيق الممارسات التي تجعلها أكثر أماناً.": "I am a first-year undergraduate student in the Faculty of Engineering at Al-Azhar University in Gaza, specialising in Cybersecurity Engineering. I am interested in understanding how digital systems work, identifying weaknesses and applying practices that make them more secure.",
- "أطوّر مهاراتي في C وC++ وJava وPython وتقنيات الويب، وأهتم بأمن تطبيقات الويب والشبكات ومبادئ البرمجة الآمنة. أؤمن أن التعلم الحقيقي يظهر في التطبيق؛ لذلك أعمل على بناء مشاريع تقنية توضح المفاهيم الأمنية وتحولها إلى تجارب عملية.": "I am developing my skills in C, C++, Java, Python and web technologies, with an interest in web application security, networks and secure programming principles. I believe learning is strongest when put into practice, so I build technical projects that demonstrate security concepts through practical examples.",
+ "طالب هندسة | الأمن السيبراني": "Engineering student | Cybersecurity",
+ "أدرس في السنة الأولى من بكالوريوس الهندسة بجامعة الأزهر – غزة، وأطمح للتخصص في هندسة الأمن السيبراني. أعمل على بناء أساس تقني متين في البرمجة وأمن التطبيقات والشبكات، وأسعى إلى تحويل ما أتعلمه إلى مشاريع عملية تساعد على حماية الأنظمة والبيانات.": "I am in the first year of a bachelor's programme in Engineering at Al-Azhar University in Gaza, aiming to specialise in Cybersecurity Engineering. I am building a strong technical foundation in programming, application security and networks, and aim to turn what I learn into practical projects that help protect systems and data.",
+ "أنا طالب في السنة الأولى من مرحلة البكالوريوس بكلية الهندسة في جامعة الأزهر – غزة، وأطمح للتخصص في هندسة الأمن السيبراني. يتركز اهتمامي على فهم كيفية عمل الأنظمة الرقمية، واكتشاف نقاط الضعف فيها، وتطبيق الممارسات التي تجعلها أكثر أماناً.": "I am a first-year undergraduate student in the Faculty of Engineering at Al-Azhar University in Gaza, aiming to specialise in Cybersecurity Engineering. I am interested in understanding how digital systems work, identifying weaknesses and applying practices that make them more secure.",
+ "أطوّر مهاراتي في C وC++ وPython وتقنيات الويب، وأهتم بأمن تطبيقات الويب والشبكات ومبادئ البرمجة الآمنة. أؤمن أن التعلم الحقيقي يظهر في التطبيق؛ لذلك أعمل على بناء مشاريع تقنية توضح المفاهيم الأمنية وتحولها إلى تجارب عملية.": "I am developing my skills in C, C++, Python and web technologies, with an interest in web application security, networks and secure programming principles. I believe learning is strongest when put into practice, so I build technical projects that demonstrate security concepts through practical examples.",
  "أدرس حالياً": "Current study",
  "طالب هندسة – السنة الأولى": "First-year Engineering student",
  "هندسة الأمن السيبراني": "Cybersecurity Engineering",
@@ -170,6 +170,7 @@ document.addEventListener("DOMContentLoaded", function () {
  "عرض الشهادة الأصلية": "View original certificate",
  "التحقق من الشهادة ↗": "Verify certificate ↗",
  "طوّرت تطبيقاً تعليمياً باستخدام Python وFastAPI وSQLite، بُني في نسختين: نسخة توضح ثغرات شائعة ونسخة محسّنة لمعالجتها. يتناول المشروع حقن SQL وStored XSS وCSRF وتزوير ملفات تعريف الارتباط وتخمين كلمات المرور، ويعرض وسائل الحماية مثل الاستعلامات المعلّمة ورموز CSRF وتوقيع الجلسات وتحديد محاولات تسجيل الدخول. أضفت اختبارات للتحقق من الفرق بين النسختين.": "I developed an educational application using Python, FastAPI and SQLite in two versions: one demonstrating common vulnerabilities and another hardened to address them. The project covers SQL injection, stored XSS, CSRF, forged cookies and password guessing, and demonstrates safeguards such as parameterised queries, CSRF tokens, signed sessions and login rate limiting. I also added tests to verify the differences between the two versions.",
+ "الكود الكامل لكل مشاريعي منشور على GitHub، ويمكنكم مراجعته والتأكد منه:": "The full source code of all my projects is on GitHub, where you can review and verify it:",
  "النسخة غير الآمنة مخصّصة للتجربة المحلية فقط.": "The vulnerable version is intended for local testing only.",
  "Python": "Python",
  "FastAPI": "FastAPI",
@@ -177,7 +178,7 @@ document.addEventListener("DOMContentLoaded", function () {
  "Pytest": "Pytest",
  "Web Security": "Web Security",
  "هندسة | هندسة الأمن السيبراني": "Engineering | Cybersecurity Engineering",
- "طالب بكالوريوس هندسة | هندسة الأمن السيبراني": "Undergraduate Engineering Student | Cybersecurity Engineering"
+ "طالب بكالوريوس هندسة | الأمن السيبراني": "Undergraduate Engineering Student | Cybersecurity"
 };
     const button = document.querySelector(".lang-toggle");
     const items = [];
